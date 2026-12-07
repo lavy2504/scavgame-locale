@@ -4453,7 +4453,7 @@
                 "Nutriments gaspillés."
             ],
             "vomitblood": [
-                "Argh... T-that signifies internal bleeding.",
+                "Argh... Ce-ceci indique une hémorragie interne.",
                 "Kof... Sang. Hémorragie. Interne.",
                 "Euurgh... Besoin de.. traitement.",
                 "Mon vomi... *tousse* ... à un gout métallique.",
@@ -4463,50 +4463,50 @@
             ],
             "full": [
                 "Je suis complètement rassasié.",
-                "I require no more sustenance for the time being.",
-                "This will hold me over for a while.",
-                "My caloric intake is sufficient.",
-                "Adequately fed.",
-                "This is well over the calorie norm."
+                "Je n'ai plus besoin de manger pour le moment.",
+                "Ceci me suffira pour un certain temps.",
+                "Mon apport calorique est suffisant.",
+                "Suffisamment nourri.",
+                "Ceci est bien au-delà be mes besoins énergétiques."
             ],
             "hungry": [
-                "I require sustenance.",
-                "I am hungry.",
-                "It seems I require nourishment.",
-                "I am salivating.",
-                "I require nutrients.",
-                "I need to have energy intake.",
-                "Food required."
+                "J'ai besoin de nourriture.",
+                "J'ai faim.",
+                "Il semble que j'ai besoin de me nourrir",
+                "Je salive.",
+                "J'ai besoin de nutriments.",
+                "Je nécessite des apports énergétiques.",
+                "Nourriture requise."
             ],
             "starving": [
-                "I urgently require sustenance...",
-                "This is a painful, burning hunger.",
-                "I need food to focus...",
-                "Stomach... Crying...",
-                "Starvation imminent.",
-                "Sustenance...Needed...",
-                "Food is critical for survival."
+                "J'ai urgemment besoin de nourriture...",
+                "Ceci est une faim de loup douloureuse.",
+                "J'ai besoin de nourriture pour me concentrer...",
+                "Estomac... Pleure...",
+                "Mort de faim imminente.",
+                "Nourriture...Requise...",
+                "Se nourrir est crucial pour survir."
             ],
             "thirsty": [
-                "I require hydration.",
-                "I ought to consume water.",
-                "Hydration would be optimal.",
-                "My throat feels unusually dry. Verdict: Poor hydration.",
-                "Would be wise to prepare the day's water ration ahead of time.",
-                "I require water.",
-                "Water required."
+                "J'ai besoin d'hydratation.",
+                "Je devrais boire de l'eau.",
+                "S'hydrater serait optimal.",
+                "J'ai la gorge anormalement sèche. Verdict: manque d'hydratation.",
+                "Il serait sage de préparer d'avance une ration d'eau pour la journée.",
+                "J'ai besoin d'eau.",
+                "Eau requise."
             ],
             "dehydrated": [
-                "I'm really dehydrated.",
-                "I am becoming dangerously dry on the inside.",
-                "Shouldn't be rationing water...",
-                "I believe my body's water content... is depleted.",
-                "Need to... replenish... liquids...",
-                "Situation necessitates.. hydration...",
-                "Dehydration...",
-                "Urgently... Water.",
-                "Dessication is... a pathetic way... to die...",
-                "Fluid intake is critical for continued survival..."
+                "Je suis très déshydraté.",
+                "Je deviens dangereusement sèche à l'intérieur.",
+                "Ne devrait pas rationner l'eau...",
+                "Je crois que ma teneur en eau... est épuisé.",
+                "Besoin de... refaire le plein... de liquides...",
+                "La situation nécessite.. de l'hydratation...",
+                "Déshydratation...",
+                "Eau... urgemment.",
+                "Mourrir de dessiccation... est... pathétique...",
+                "Un apport en liquides est crucial pour continuer de survire..."
             ],
             "limbmuscle": [
                 "My <limb> is in an immobile state.",
