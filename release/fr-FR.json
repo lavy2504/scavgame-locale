@@ -1641,7 +1641,7 @@
         "runsetsleepcyclespeed": "Vitesse du cycle veille-sommeil",
         "runsetsleepcyclespeeddsc": "La vitesse que votre énergie diminue lorsque reveillé et régénère lorsqu'endormi",
         "runsetencumbrancecap": "Limite de charge",
-        "runsetencumbrancecapdsc": "Poids transportable avant l'encombrement.",
+        "runsetencumbrancecapdsc": "Poids transportable avant l'encombrement",
         "runsetnosleeprestrictions": "Lever les restrictions pour dormir",
         "runsetnosleeprestrictionsdsc": "Vous pouvez toujours dormir, même lorsque vous n'êtes pas fatigué ou êtes souffrant/malade/etc.",
         "runsettraderchance": "Proba. d’apparition des marchands",
