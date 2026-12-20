@@ -5389,21 +5389,21 @@
         },
         {
             "seeGravel": [
-                "Hhrnnn... la...",
+                "Hhrnnn... là...",
                 "Nnhh... G-ris...",
                 "Du-ne... Va...",
-                "...Pour-quoi s-top..?",
+                "...Pour-quoi arrê-té..?",
                 "Nnnhh... Coin à bou-ffe...",
                 "Ar-ri-vé.",
                 "Fr-oid..?"
             ],
             "eatGood": [
                 "Nngghhhrr! Mi-am!!",
-                "Ngghraahhh! Du-ne Ai-me..!",
+                "Ngghraahhh! Du-ne ai-me..!",
                 "Hnnn...Hnnnrr...B-on...",
                 "Bou-ffe... Ai-me...",
-                "G-out... Spe-ci-al... Nhhrr...",
-                "Nrr... aAi-me...",
+                "G-out... Spé-ci-al... Nhhrr...",
+                "Nrr... Ai-me...",
                 "Ve-ut... Enc-ore..."
             ],
             "eatMediocre": [
@@ -5492,14 +5492,14 @@
                 "Mordre?",
                 "...Nggh... Veu-x...",
                 "Fa-im...",
-                "*Salive*",
+                "*salive*",
                 "O-ù... Man-ger..?",
                 "Mor-dre...",
                 "Ma-nger..?",
                 "Du-ne...m-anger..?"
             ],
             "starving": [
-                "*Salive beaucoup*",
+                "*salive beaucoup*",
                 "Be-soin... Man-ger!",
                 "Ngghhhhrrr! Bou-ffe!!!",
                 "NGHHRRHHH!! Où man-ger!?",
@@ -5511,30 +5511,30 @@
                 "Ea-u...",
                 "Mmm... B-oire..?",
                 "Du-ne... E-au...",
-                "Veu-t... E-au..?",
+                "Veu-x... E-au..?",
                 "B-oire..."
             ],
             "dehydrated": [
                 "Veux... E-au..!",
                 "Ngghh... S-ec...",
-                "Eau...main-tenat!!",
+                "Eau...main-tenant!!",
                 "Gghrhhh... E-au!!",
                 "Du-ne... as-soiffé..!",
-                "Du-ne... e-au... LA!",
-                "Gghhrraaaghh! B-oire! La..!"
+                "Du-ne... E-au... LÀ!",
+                "Gghhrraaaghh! B-oire! Là..!"
             ],
             "limbmuscle": [
                 "<limb> pas bou-ger...",
-                "Du-ne <limb> stop mar-cher..?",
+                "Du-ne <limb> arrête mar-cher..?",
                 "Du-ne beso-in nouv-eau <limb>.",
                 "<limb> pas marche...nngrrhh...",
                 "<limb> est mé-chant..! Gghhrr!",
-                "Du-ne...<limb> ma-l..!"
+                "Du-ne...<limb> bo-bo..!"
             ],
             "limbinfected": [
                 "Du-ne <limb> chau-d...",
                 "Mal-ade..?",
-                "Nnnrr...<limb> biz-ard..?",
+                "Nnnrr...<limb> biz-arre..?",
                 "Du-ne <limb> gr-atte..?",
                 "Hhnnn...<limb> sem-ble bi-zarre..."
             ],
@@ -5548,8 +5548,8 @@
             "sad": [
                 "Triste.",
                 "Du-ne tris-te.",
-                "Pas s-ourir...",
-                "Du-ne pas s-ourir...",
+                "Pas sou-rire...",
+                "Du-ne pas sou-rire...",
                 "Du-ne tr-iste.",
                 "Pas con-ten...",
                 "Du-ne pas con-ten..."
@@ -5559,8 +5559,8 @@
                 "Bou-ffe fait du-ne sent-ir mieux...",
                 "Tr-ès triiii-ste...",
                 "Tr-ès tri-ste du-ne...",
-                "Grrr..Espr-it nul.",
-                "Grrhhh...du-ne espr-it nul...",
+                "Grrr..tê-te nulle.",
+                "Grrhhh...du-ne tê-te nulle...",
                 "Nhhhhrr...",
                 "Nnnngggrhhh... Ghhr...",
                 "Gghhhrr...",
@@ -5582,10 +5582,10 @@
                 "GGHHRAGGHHH!! HAAAAISSS!!!",
                 "GGHHRAGGHHH!! DUUNNNE!!!! HAIIIS!!!",
                 "AAARHHGHHHHNNHH!!! GGRAGGHHHHHH!",
-                "ENNCOLLEREEE! GGRHHAANNGHHH!",
-                "NNNGRRAGHHHH! DU-NE.... DET-RUIRE!!!",
-                "NNNGRRAGHHHH! HAAAISS! DE-TRUIRE!!!",
-                "GGHHRAAHHHGNHH! DU-NE HAIS! DE-TRUIRE!!!"
+                "ENNCOLLÈREEE! GGRHHAANNGHHH!",
+                "NNNGRRAGHHHH! DU-NE.... DÉT-RUIRE!!!",
+                "NNNGRRAGHHHH! HAAAISS! DÉ-TRUIRE!!!",
+                "GGHHRAAHHHGNHH! DU-NE HAIT! DÉ-TRUIRE!!!"
             ],
             "angeronitem": [
                 "NNGRRUUAAANNGHHHH! NNNGHH.... Nrrghhhh... Du-ne détr-uit... Ami..."
@@ -5612,16 +5612,16 @@
             ],
             "bleeding": [
                 "Sa-ng...",
-                "Du-ne...Sa-ng...",
+                "Du-ne...sa-ng...",
                 "Du-ne...fuit...",
-                "Fuit...jaune...",
-                "Ja-une...N-ul...",
-                "N-ul...san-g...",
-                "N-ul...du-ne mal..!",
+                "Fuite...jaune...",
+                "Ja-une...m-al...",
+                "M-al...san-g...",
+                "M-al...du-ne bobo..!",
                 "Ngghhhrr! Du-ne ble-ssé!",
                 "Grrhhhh! Du-ne be-soin aide!",
-                "A-l'aide!! Du-ne!",
-                "Du-ne be-soin soin..!",
+                "À-l'aide!! Du-ne!",
+                "Du-ne be-soin soins..!",
                 "Nnnrr... Du-ne jau-ne...",
                 "Nrr... S-ang...",
                 "Nrrhh... Du-ne...s-ang!!"
@@ -5632,33 +5632,33 @@
                 "Du-ne...fuit!! L-à!!",
                 "F-fuite...jaune! Du-ne ai-de!!",
                 "Ja-une!! Pas bi-en!!!",
-                "N-ul...san-g...",
-                "N-ul...du-ne mal..!",
+                "M-al...san-g...",
+                "M-al...du-ne bobo..!",
                 "Ngghhhrrrnnghhhr!",
                 "Grrhhhhnnnghh!",
-                "Ai-de!! Du-ne! Mai-tenant!!!",
+                "Ai-de!! Du-ne! MAIN-TENANT!!!",
                 "Du-ne besoi-n soin..! AI-DE!!",
                 "NnnrrrhhNGHHH!! DU-NE TROP JA-UNE!!",
                 "Nrrgghhh!!! S-ang!!!",
-                "Nrrhh.! Du-ne S-ang!! Beau-coup!!!"
+                "Nrrhhh..! Du-ne s-ang!! Beau-coup!!!"
             ],
             "steponglass": [
                 "Du-ne ve-rre...",
-                "Ne-tois t-ruc blesse du-ne!!",
+                "T-ruc cl-air blesse du-ne!!",
                 "Du-ne bo-bo poi-ntu!!!"
             ],
             "seecorpse": [
-                "Bou-ffe grtu-ite?",
+                "Bou-ffe grat-uite?",
                 "Hhnnn..?",
                 "Ooo...",
-                "Mmm... grat-ite..?",
+                "Mmm... grat-uite..?",
                 "Mmmmrr... Am-i..?",
                 "Hrnn!! Am-i! Oh....",
                 "Mmm... Miam... Tr-ouvé..?",
-                "Du-ne... Tr-ouvé Am-i..?",
-                "Pour-quoi Am-i pas bou-ger..?",
+                "Du-ne... Tr-ouvé am-i..?",
+                "Pour-quoi am-i pas bou-ger..?",
                 "Bouffe!",
-                "*Salive*",
+                "*salive*",
                 "Aaarrh! Sal-ut?"
             ],
             "seecorpsedesensitized": [
@@ -5670,7 +5670,7 @@
                 "Pl-us bouffe pour du-ne.",
                 "Sal-ut!!",
                 "Du-ne voit pl-us cad-avre.",
-                "Tell-ment de mor-ts!",
+                "Telle-ment de mor-ts!",
                 "Ple-in de bou-ffe!"
             ],
             "seecorpsesuicidal": [
@@ -5697,10 +5697,10 @@
                 "Du-ne trop chaud!!",
                 "Beso-in... Fro-id...",
                 "Trop.. Ch-aud...",
-                "Nnhggh... To..urne!"
+                "Nnhggh... Ét..ourdi!"
             ],
             "exerted": [
-                "Nnnghh... E-puisé...",
+                "Nnnghh... É-puisé...",
                 "Du-ne... Repos...",
                 "*hufr*",
                 "Nnnrr.. Tra-vailé... Trop!"
@@ -5723,14 +5723,14 @@
                 "Ggrrrh..! T-rop fr-oid..."
             ],
             "emaciated": [
-                "Du-ne... T-rop fin...",
-                "Fin...",
+                "Du-ne... T-rop mince...",
+                "Mince...",
                 "D...oit. Man-ger p-lus...",
-                "Du-ne... F-in!!",
-                "T-rop... Fin..."
+                "Du-ne... Mai-gre!!",
+                "T-rop... Maigre..."
             ],
             "obese": [
-                "Du-ne mange tr-ès bie-n!",
+                "Du-ne manger tr-ès bie-n!",
                 "Nhhrr! Du-ne dodu!",
                 "Du-ne... Gros..? Nrrr..."
             ],
@@ -5753,10 +5753,10 @@
                 "Mmmmrrrhhhrrn..!"
             ],
             "opiatewithdrawal": [
-                "Du-ne...tr-amble..",
+                "Du-ne...tr-emble..",
                 "Nnhrhhggh...m-al!!",
-                "Du-ne...veux pl-us...de tr-uc...",
-                "Nghhrr...! Nul..!",
+                "Du-ne...veut pl-us...de tr-uc...",
+                "Nghhrr...! Mal..!",
                 "P-llllurrhnnngg....nnhrrhh...nnnhgghhrrr!"
             ],
             "cantBreathe": [
@@ -5806,19 +5806,19 @@
                 "FFRAAAAA!"
             ],
             "hitbycreature": [
-                "Oh? A-mi mords?",
+                "Oh? A-mi mord?",
                 "Nggrch! Mé-chante b-ête!!",
                 "GGRRGHHH! DU-NE TU-ER!!!!",
                 "GRRACK! LAI-SSE DU-NE!",
                 "GGRHR! MOI MOR-DRE!",
-                "RGHGN! DU-NE VANGENCE!",
-                "GNACK! ME-CHANT!"
+                "RGHGN! DU-NE VENGEANCE!",
+                "GNACK! MÉ-CHANT!"
             ],
             "dirty": [
                 "Du-ne... Sa-le..?",
                 "Du-ne besoin bai-n...",
-                "Du-ne sens odeur.",
-                "Sends terre.",
+                "Du-ne sent odeur.",
+                "Sens terre.",
                 "Sen-s odeur.",
                 "Pua-nt.",
                 "Pue. Pas bien!",
@@ -5838,7 +5838,7 @@
                 "Nrrr...du-ne por-te beau-coup."
             ],
             "watchlike": [
-                "Grrr. Met-al a-mi biz-arre!"
+                "Grrr. A-mie en mét-al biz-arre!"
             ],
             "drillend": [
                 "Du-ne peur.",
@@ -5855,7 +5855,7 @@
             ],
             "murderregret": [
                 "DU-NE GAGNE!",
-                "DU-NE BATTU ME-CHANT A-MI!",
+                "DU-NE BATTU MÉ-CHANT A-MI!",
                 "GRRAAACCHH! AAHHAAKAKA!! AAAAAUURAHHACGGHRAAAA!! DU-NE FOOOOORRRRTT!!!!",
                 "DU-NE CHASSE AMI F-AIBLE!!!",
                 "DU-NE CHASSE BOU-FFE!!",
@@ -5914,7 +5914,7 @@
                 "W...pou-rquoi...",
                 "D...dnnrhh...Nhhhh...",
                 "Rrrnn...Hhhh...Du-ne....meurt...?",
-                "Lum-ière....vi-ens...",
+                "Lum-ière....vi-ent...",
                 "Sen-s...nu-l...",
                 "est...fin..?",
                 "est.....fini...",
