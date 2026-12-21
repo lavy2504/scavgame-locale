@@ -5604,7 +5604,7 @@
                 "Ngrrhhh",
                 "Grrr...",
                 "Mnnhh...",
-                "*Feule*",
+                "*feule*",
                 "Non...",
                 "Du-ne...",
                 "Nnnnrrr...",
@@ -5708,9 +5708,9 @@
             "exhausted": [
                 "Nhhgh... Re-pos..!",
                 "Gghrhrhh... Do...rmi!!!",
-                "Ggrhhh...! S-top...",
+                "Ggrhhh...! Arr-ête...",
                 "Ngghhhhrrrrrrhh...",
-                "*Haaa*"
+                "*halète*"
             ],
             "freezing": [
                 "Du-ne... Si... Fr-oid...",
@@ -5943,7 +5943,7 @@
                 "GGHHHRRAAaaaahhh....hhnnnh...nnnh...n..?"
             ],
             "cargoimpale3": [
-                "Hhr...n..mmm...du-ne peux par-tir..."
+                "Hhr...n..mmm...du-ne peut par-tir..."
             ],
             "wwmrwrongway": [
                 "Du-ne... Stu-pide. Pas ic-i."
@@ -5958,10 +5958,10 @@
                 "Oo! En-core? Pl-us bou-ffe à trou-ver!"
             ],
             "endlessloop3": [
-                "Du-ne poss-ède ca-ve."
+                "Du-ne poss-ède gro-tte."
             ],
             "endlessloopdefault": [
-                "Nrrrg! Wheee! Du-ne gagne!"
+                "Nrrrg! Wheee! Du-ne gagner!"
             ],
             "endpodexamine": [
                 "Fau-t sortir?"
@@ -5979,7 +5979,7 @@
                 "(Faim...)"
             ],
             "labthink2": [
-                "(Du-ne voit bouffe. Du-ne pre-ndre. Du-ne par-s.)"
+                "(Du-ne voit bouffe. Du-ne pre-ndre. Du-ne par-t.)"
             ],
             "labthink2chip": [
                 "(Du-ne pas avoir bou-ffe. Du-ne tri-ste.)"
@@ -5999,8 +5999,8 @@
                 "GGRAAGHHH! GRRRRRHHH!!!",
                 "NNRRUUAAAAARRGHHHH!!",
                 "MO-RT VI-ENT!!!",
-                "VEN-NNEZ A DU-NE!!!",
-                "DU-NE FE-TE ON F-LESH!!!"
+                "VE-NEZ À DU-NE!!!",
+                "DU-NE RÉ-GALÉ PAR CH-AIR!!!"
             ],
             "tradermeetnormal": [
                 "Mmm... Sa...lut....",
@@ -6171,21 +6171,21 @@
                 "A-mi... Vomi... Sentir ma-lade?"
             ],
             "vomitbloodresponse": [
-                "Du-ne... sens san-g... de... Am-i... Bon..?"
+                "Du-ne... Sens san-g... De... Am-i... Bon..?"
             ],
             "hungryresponse": [
                 "Du-ne comprends... Dune fai-m aussi!",
                 "Oui... Du-ne besoin man-ger aussi!"
             ],
             "thirstyresponse": [
-                "Du-ne boit flaque... Sens mi-eux... A-mi essaye?",
+                "Du-ne boit flaque... Sent mi-eux... A-mi essaye?",
                 "Mm-m... Slu-rp heu-re?"
             ],
             "sadresponse": [
                 "Fri-end sent mal..? Pour-quoi?"
             ],
             "depressedresponse": [
-                "Fri-end sem-ble tr-ès triste... Vi-ent ass-oir av-ec Du-ne!"
+                "Fri-end sem-ble tr-ès triste... Vi-ent ass-ir av-ec Du-ne!"
             ],
             "selfharmresponse": [
                 "Pour-quoi a-mi se ble-sse? A-mi mé-chant?"
@@ -6198,22 +6198,22 @@
                 "Du-ne sent jam-ais trop chaud! Du-ne aime..."
             ],
             "coldresponse": [
-                "Du-ne peur du fr-oid... Pièce est ch-aud! Am-i res-te av-ec Dune..."
+                "Du-ne peur du fr-oid... Pièce est ch-aude! Am-i res-te av-ec Dune..."
             ],
             "bleedingresponse": [
-                "A-mi is hurt. Fri-end need help!",
-                "Am-i sens le san-g. Du-ne aime."
+                "A-mi a mal. A-mi besoin aide!",
+                "Am-i sent le san-g. Du-ne aime."
             ],
             "painresponse": [
                 "A-mi a mal..?",
-                "Du-ne comp-ends... Du-ne sens aussi bobo! A-mi ok?"
+                "Du-ne compr-end... Du-ne sent aussi bobo! A-mi ok?"
             ],
             "dirtyresponse": [
                 "C'est quoi sa-le?"
             ],
             "encumberedresponse": [
-                "Peux prendre ami aff-ai-res?",
-                "Du-ne peux porter!"
+                "Peux prendre ch-oses a-mi?",
+                "Du-ne peut porter!"
             ],
             "dyingresponse": [
                 "Qu-e ce qui va pas avec a-mi..?",
